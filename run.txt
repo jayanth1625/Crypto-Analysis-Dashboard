@@ -1,0 +1,5 @@
+conda create -n crypto_env python=3.10 -y
+conda activate crypto_env
+pip install streamlit pandas yfinance plotly prophet textblob matplotlib seaborn scikit-learn feedparser
+cd Desktop\CryptoProject
+streamlit run app.py
